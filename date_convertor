@@ -1,0 +1,3 @@
+def mul(a,b):
+    """Return the mul of a and b."""
+    return a * b
