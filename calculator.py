@@ -1,8 +1,13 @@
 def add(a,b):
-    """Return the sum of a and b."""
+    """Return the addition of a and b."""
     return a + b
 
+<<<<<<< HEAD
     def sub(a,b):
     """Return the subtarction of a and b."""
+=======
+def sub(a,b):
+    """Return the subtraction of a and b."""
+>>>>>>> fix1
     return a - b
     
