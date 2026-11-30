@@ -3,6 +3,6 @@ def add(a,b):
     return a + b
 
     def sub(a,b):
-    """Return the sub of a and b."""
+    """Return the subtarction of a and b."""
     return a - b
     
