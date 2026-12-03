@@ -4,7 +4,7 @@ def add(a,b):
 
 <<<<<<< HEAD
     def sub(a,b):
-    """Return the subtarction of a and b."""
+    """Return the subtarction of a and b domy change in master."""
 =======
 def sub(a,b):
     """Return the subtraction of a and b."""
