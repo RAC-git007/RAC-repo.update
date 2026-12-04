@@ -10,4 +10,4 @@ def sub(a,b):
     """Return the subtraction of a and b."""
 >>>>>>> fix1
     return a - b
-    
+"now this updated"
