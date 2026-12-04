@@ -11,3 +11,5 @@ def sub(a,b):
 >>>>>>> fix1
     return a - b
 "now this updated"
+
+//git calculator code python
