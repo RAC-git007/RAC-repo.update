@@ -1,0 +1,35 @@
+import java.util.*;
+public class Main{
+    public static void main(String[] args){
+        System.out.println("Enter the values ");
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        int b = sc.nextInt();
+
+        System.out.println("Add = 1");
+        System.out.println("sub = 2");
+        System.out.println("mul = 3");
+        System.out.println("div = 4");
+
+
+        int opp = sc.nextInt();
+
+
+
+        if(opp==1){
+            System.out.println(a+b);
+        }
+        if (opp==2){
+            System.out.println(a-b);
+        }
+        if (opp==3){
+            System.out.println(a*b);
+        }
+        if (opp==4){
+            System.out.println(a/b);
+
+        }
+
+
+    }
+}
